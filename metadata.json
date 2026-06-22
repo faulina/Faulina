@@ -1,0 +1,6 @@
+{
+  "name": "Arana Nusantara",
+  "description": "Artisanal Handmade Pottery & Specialty Indonesian Coffee Studio - A unique modern UMKM showcase with an interactive custom souvenir designer, active pricing calculator, and AI helper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
